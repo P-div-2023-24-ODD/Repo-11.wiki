@@ -1,0 +1,1 @@
+A paper cutting machine is  device designed to precisely cut sheets of paper or other paper materials in various shapes and sizes.It incorportes mechansim such as blades , rollers and control system to ensure accurate and efficient cutting ,making it a valuable tool to get precise material dimensions. ## # 
