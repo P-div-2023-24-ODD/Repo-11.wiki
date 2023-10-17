@@ -1,4 +1,21 @@
 # establishing functions
+<html>
+<body>
+<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+
+1 | check the availability of the paper
+-- | --
+2 | sense the paper
+3 | hold the paper
+4 | move the paper towards the blade
+5 | stop the paper
+6 | cut the paper
+7 | release the trimmed paper
+8 | also cut papers in bulk
+
+<!--EndFragment-->
+</body>
+</html>
 # functions from user and designer perspective 
 <html>
 <body>
