@@ -21,4 +21,37 @@ Team X | Functions from User Perspective | Functions from Designer perspective
 #  function tree
 #  function clustering 
 #  identified subsysytems
+<html>
+<body>
+<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
 
+1 | cutting the papers
+-- | --
+2 | notifiers
+3 | power consumption
+
+<!--EndFragment-->
+</body>
+</html>
+
+#  Establishing means morphological chart
+<html>
+<body>
+<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+
+  |   |   |   |   |  
+-- | -- | -- | -- | -- | --
+  |   |   |   |   |  
+  |   |   |   |   |  
+  |   | Activity 4 - Selection of means for each concepts
+  | Subfunctions | Concept 1 | Concept 2 | Concept 3 | Concept 4
+  | cutting the paper | angle blade | normal blade | milling blade | rotating blade
+  | notifiers | led blink | vibrator | buzzer | tune
+  | power consumption | battery | current | generator | petrol
+  |   |   |   |   |  
+  |   |   |   |   |  
+  |   |   |   |   |  
+
+<!--EndFragment-->
+</body>
+</html>
