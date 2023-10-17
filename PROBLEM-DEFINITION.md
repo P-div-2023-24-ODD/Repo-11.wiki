@@ -1,13 +1,9 @@
  # NEED STATEMENT
 LOT OF PAPERS ARE TAKING UP SPACE.DESIGN A SOLUTION TO GET RID OF THE PAPERS BY REDUCING THEIR SIZE.
 ##  PROBLEM DEFINITION
- 1.  NEED STATEMENT:PAPER CUTTING MACHINE.
-1.   DESIGNERS:VARSHA,SHIFA,MADHU,SAGAR,BALAKRISHNA.
-1.   USERS:TEACHERS
+ Version 1.0
 
-<html>
-<body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+
 
 Sl.no | Questions | Answers | Objective | Function | Constraint
 -- | -- | -- | -- | -- | --
