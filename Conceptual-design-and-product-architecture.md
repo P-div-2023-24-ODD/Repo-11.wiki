@@ -1,4 +1,5 @@
 # establishing functions
+# functions from user and designer perspective 
 <html>
 <body>
 <!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
@@ -16,3 +17,8 @@ Team X | Functions from User Perspective | Functions from Designer perspective
 <!--EndFragment-->
 </body>
 </html>
+
+#  function tree
+#  function clustering 
+#  identified subsysytems
+
