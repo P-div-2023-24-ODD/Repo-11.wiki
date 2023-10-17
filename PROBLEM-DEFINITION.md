@@ -4,7 +4,7 @@ LOT OF PAPERS ARE TAKING UP SPACE.DESIGN A SOLUTION TO GET RID OF THE PAPERS BY 
  Version 1.0
 
 
-
+#  questions and answers 
 Sl.no | Questions | Answers | Objective | Function | Constraint
 -- | -- | -- | -- | -- | --
 1 | What is the main function to be performed? | Mainly paper cutting |   | Yes |  
