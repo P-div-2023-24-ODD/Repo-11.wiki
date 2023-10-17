@@ -1,15 +1,13 @@
  # NEED STATEMENT
 LOT OF PAPERS ARE TAKING UP SPACE.DESIGN A SOLUTION TO GET RID OF THE PAPERS BY REDUCING THEIR SIZE.PAPER CUTTING MACHINES ARE OF IMMENCE IMPORTANCE IN INDUSTRIAL SECTOR,WHERE PAPER CUTTING IS DONE AT A LARGER SCALE.IT SAVES TIME, HUMAN RESOURCE AND CAN BE DONE WITH MINIMUM ERRORS.THE MACHINES CUTS SAME AMOUNT OF PAPER IN LESS THAN 10 MINUTES,WHILE MANUAL LABOUR AND OTHER EQUIPMENTS WOULD TAKE LONGER.IT HAS A CENTRALIZED  CONTROL SYSTEM NECESSARY FOR EFFICIENCY.THE NEED FOR PRODUCTION OF HIGH QUALITY RAW MATERIALS ,QUALITY WORK WITH SKILL MAKE IT IMPORTANT FOR THE USE AND PRODUCTION OF PAPER CUTTING MACHINES.
-
+<html>
+<body>
+<!--StartFragment--><google-sheets-html-origin><style type="te<html>
  ### QUESTION AND ANSWERS
-
-
-
 Sl.no | Questions | Answers | Objective | Function | Constraint
 -- | -- | -- | -- | -- | --### 
 1 | What is the main function to be performed? | Mainly paper cutting |   | Yes |  
-2 | What is the budget range? | Between 2500-3000 rupees |   |   | Yes
-3 | What about the maintanance of the machine? | It should have minimal maintenance | Yes |   |  
+2 | What is the budget range? | Between 2500-3000 rupees |   |   | Yes3 | What about the maintanance of the machine? | It should have minimal maintenance | Yes |   |  
 4 | How shoud be the efficiency of the machine? | It should be 100 % efficient | Yes |   |  
 5 | Shoud the machine cut the paper of fixed dimensions? | The dimensions of the paper can vary |   |   | Yes
 6 | How many type of materials of paper should the machine cut? | Different type of materials of paper should be cut | Yes |   |  
@@ -23,12 +21,12 @@ Sl.no | Questions | Answers | Objective | Function | Constraint
   |   | papers seperately |   | Yes |  
 11 | Should the speed be controlable ? | It should be able to vary the speed |   | Yes |  
 12 | Should it notify after the completion of process? | The machine should notify |   | Yes |  
+<!--EndFragment-->
+* 
+***
 
 #  basic survey and literature 
-<html>
-<body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
-
+c
 sl.no | observation from surveys | Requirements |  
 -- | -- | -- | --
 1 | weight of the machine | it shoul be portable and easy to carry |  
@@ -46,15 +44,16 @@ sl.no | observation from surveys | Requirements |  
 
 
 ### IDENTIFYING CLIENT'S OBJECTIVES
-|Sl.No|Objectives|
-|1|Precise paper cutting|
-|2|Easy maintainance|
-|3|Safety features|
-|4|User friendly|
-|5|Size of machine|
-|6|Weight of the machine|
-|7|Paper sensing|
-|8|Mnimum time for paper cutting|
+Sl.No|Objectives
+--|-- ###
+1|Precise paper cutting
+2|Easy maintainance
+3|Safety features
+4|User friendly
+5|Size of machine
+6|Weight of the machine
+7|Paper sensing
+8|Mnimum time for paper cutting
 
 ### PROBLEM DEFINATION VERSION 1.1
 ## The paper cutting machiene is a user friendly device with minimum maintainance 
@@ -65,14 +64,15 @@ sl.no | observation from surveys | Requirements |  
 
 
   ### IDENTIFY CONSTRAINTS
-     |Sl.No|Constraints|
-     |1|Budget within 2500 to 3000|
-     |2|Weight within 3 to 3.5kg|
-     |3|Easy Maintenance|
-     |4|Size|
-     |5|Minimum time consumption|
-     |6|Eco-friendly|
-     |7|Usage of arduino|
+     Sl.No|Constraints
+      --|--  ###
+     1|Budget within 2500 to 3000
+     2|Weight within 3 to 3.5kg
+     3|Easy Maintenance
+     4|Size
+     5|Minimum time consumption
+     6|Eco-friendly
+     7|Usage of arduino
 
 
      ### PROBLEM DEFINATION VERSION 1.2
@@ -105,4 +105,4 @@ The paper cutting machiene is a user friendly device with minimum maintainance
  of components that are eco-friendly.One of the major components of the device should be arduino.
  The machine must be automatic.There should be features to control speed as per the client's usage
  And special compartments must be created for separate storage of input papers and collection of 
- trimmed papers and waste collection .
+ trimmed papers and waste collection .> 
