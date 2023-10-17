@@ -53,10 +53,10 @@ Sl.No|Objectives
 5|Size of machine
 6|Weight of the machine
 7|Paper sensing
-8|Mnimum time for paper cutting
+8|Minimum time for paper cutting
 
 ### PROBLEM DEFINATION VERSION 1.1
-## The paper cutting machiene is a user friendly device with minimum maintainance 
+## The paper cutting machine is a user friendly device with minimum maintainance 
    which cuts the paper precisely.The machine weighs approximately 3 to 3.5 kg 
    and  is small in size which can be placed easily.It has safety features like 
    paper sensors to avoid cutting of skin etc.It is time saving as the cutting process 
