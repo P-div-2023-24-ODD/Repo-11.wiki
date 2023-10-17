@@ -28,3 +28,4 @@ Sl.no | Questions | Answers | Objective | Function | Constraint
 11 | Should the speed be controlable ? | It should be able to vary the speed |   | Yes |  
 12 | Should it notify after the completion of process? | The machine should notify |   | Yes |  
 
+
