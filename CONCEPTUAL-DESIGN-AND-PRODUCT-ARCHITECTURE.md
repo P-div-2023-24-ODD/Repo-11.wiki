@@ -66,31 +66,7 @@ Team X | Functions from User Perspective | Functions from Designer perspective
 #  Establishing means morphological chart
 <html>
 <body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
 
-  |   |   |   |   |   |  
--- | -- | -- | -- | -- | -- | --
-  | Activity - 3 : Morphological Chart
-  | Serial No. | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4
-  | 1 | CUTTING FUNCTION | Blade Mechansim | Laser | Cuttting sensors | Guillotine
- 
- 
- 
- 
- 
-  | 2 | CONTROL FUNCTION | Electrical Control Board | Switches | Software Algorithms | Adjustement control
- 
- 
- 
- 
- 
-  | 3 | SAFETY FUNCTION | Emergency stop mechansim | Fuse | Overload protection circuitry | Safety manuals
- 
- 
- 
- 
- 
-  | 4 | MATERIAL HANDING | Material feed tray | Material output tray | Waste handling tray | Material handling sensors
  
  
  
