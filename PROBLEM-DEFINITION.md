@@ -42,3 +42,20 @@ Sl.no | Questions | Answers | Objective | Function | Constraint
 		papers seperately 		Yes	
 11	Should the speed be controlable ?	It should be able to vary the speed  		Yes	
 12	Should it notify after the completion of process?	The machine should notify 		Yes
+
+#  basic survey and literature
+
+<html>
+<body>
+<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+
+sl no | OBSERVATION FROM SURVEYS | REQUIREMENTS
+-- | -- | --
+1 | weight of the machine | it should be portable and easy to carry
+2 | cost | lesser the better
+3 | safety | machine should be installed with protective guards
+4 | precision cutting | machine should be designed to make precise and accurate cuts
+
+<!--EndFragment-->
+</body>
+</html>
