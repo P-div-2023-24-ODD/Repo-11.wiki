@@ -112,3 +112,26 @@ AN AUTOMATIC PAPER CUTTING MACHINE WITH HIGH EFFICIENCY AND REQUIRING MINIMAL MA
 THE MACHINE IS ABLE TO CUT DIFFERENT MATERIALS AND OF VARIOUS DIMENSIONS.THE MACHINE IS USER FRIENDLY.THE MACHINE COSTS
 ABOUT 2500-3000,THE MACHINE SHOULD BE SMALL IN SIZE WEIGHING APPROXIMATELY BETWEEN 3-3.5KG .THE MACHINE MUST HAVE AUTOMATIC 
 CONTROLLING SYSTEM AND THE DURATION OF CUTTING ONE PAPER IS 10 SECONDS.
+#  ESTABLISHING FUNCTIONS
+ <html>
+<body>
+<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+
+Sl.No | FUNCTIONS
+-- | --
+1 | Mainly cutting paper
+2 | Programming
+3 | Sensing paper and skin separately
+4 | Varying speed as per the user's choice
+5 | Notify when process is done
+6 | Collection of output papers and wasteage separately
+
+<!--EndFragment-->
+</body>
+</html>[Sl.No](http://sl.no/)	FUNCTIONS
+1	Mainly cutting paper
+2	Programming
+3	Sensing paper and skin separately
+4	Varying speed as per the user's choice
+5	Notify when process is done
+6	Collection of output papers and wasteage separately
