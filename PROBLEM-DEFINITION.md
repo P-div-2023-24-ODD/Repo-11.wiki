@@ -1,3 +1,6 @@
+#  NEED STATEMENT
+
+
 #  Questions and answers
 <html>
 <body>
@@ -59,3 +62,5 @@ sl no | OBSERVATION FROM SURVEYS | REQUIREMENTS
 <!--EndFragment-->
 </body>
 </html>
+
+#  IDENTIFYING CLIENTS OBJECTIVE
