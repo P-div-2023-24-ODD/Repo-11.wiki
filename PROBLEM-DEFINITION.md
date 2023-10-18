@@ -91,3 +91,19 @@ Sl.No | Objectives
 #  PROBLEM DEFINATION VERSION 1.1
 AN AUTOMATIC PAPER CUTTING MACHINE WITH HIGH EFFICIENCY AND REQUIRING MINIMAL MAINTENANCE ARE THE MAJOR REQUIREMENTS
 THE MACHINE IS ABLE TO CUT DIFFERENT MATERIALS AND OF VARIOUS DIMENSIONS.THE MACHINE IS USER FRIENDLY.
+#    IDENTIFY CONSTRAINTS
+<html>
+<body>
+<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+
+1 | The budget is in the range between 2500-3000 rupees
+-- | --
+2 | Minimum maintenance
+3 | The size must be small
+4 | The machine should weight between 3-3.5kg
+5 | Automated
+6 | Duration of cutting one paper must be 10 seconds
+
+<!--EndFragment-->
+</body>
+</html>
