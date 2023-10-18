@@ -1,5 +1,7 @@
 #  NEED STATEMENT
-
+There is an immence need of papers in all various industrial sectors.Large scale industries require papers for various products 
+paper cutting done manualy consumes more time with less effiency and requires heavy manual labour.Hence paper cutting machines serve a great purpose 
+in saving time resources and reduces human resource.
 
 #  Questions and answers
 <html>
