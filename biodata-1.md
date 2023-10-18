@@ -6,4 +6,4 @@
 |4.EMAIL|01fe23bec251@kletech.ac.in|01fe23bcs047@kletech.ac.in|01fe23bee085@kletech.ac.in|o1fe23bec250@kletech.ac.in|01fe23bcs046@kletech.ac.in|
 |5.INTERESTS|GAMING|CODING|DRAWING,ANIME|CALLIGRAPHY|SPORTS|
 |6.SPECIAL SKILLS| - | - | - | - | - |
-|7.GITHUB||||||
+|7.GITHUB|Sagar18092005|VarshaCA07|MadhuMManagooli|Balakrishna23062005|Shifaafnan432005|
