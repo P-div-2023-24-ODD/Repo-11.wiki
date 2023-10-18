@@ -66,3 +66,28 @@ sl no | OBSERVATION FROM SURVEYS | REQUIREMENTS
 </html>
 
 #  IDENTIFYING CLIENTS OBJECTIVE
+<html>
+<body>
+<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+
+Sl.No | Objectives
+-- | --
+1 | Minimal maintenance
+2 | Efficient
+3 | User friendly
+4 | Cutting multiple papers at a time
+5 | Versitile
+
+<!--EndFragment-->
+</body>
+</html>
+
+[Sl.No](http://sl.no/)	Objectives
+1	Minimal maintenance
+2	Efficient
+3	User friendly
+4	Cutting multiple papers at a time
+5	Versitile
+#  PROBLEM DEFINATION VERSION 1.1
+AN AUTOMATIC PAPER CUTTING MACHINE WITH HIGH EFFICIENCY AND REQUIRING MINIMAL MAINTENANCE ARE THE MAJOR REQUIREMENTS
+THE MACHINE IS ABLE TO CUT DIFFERENT MATERIALS AND OF VARIOUS DIMENSIONS.THE MACHINE IS USER FRIENDLY.
