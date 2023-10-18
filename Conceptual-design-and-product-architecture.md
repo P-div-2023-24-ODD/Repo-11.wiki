@@ -64,6 +64,7 @@ Team X | Functions from User Perspective | Functions from Designer perspective
 </html>
 
 #  Establishing means morphological chart
+
 <html>
 <body>
 <!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
