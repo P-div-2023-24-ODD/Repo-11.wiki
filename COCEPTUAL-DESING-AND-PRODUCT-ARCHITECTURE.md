@@ -66,10 +66,12 @@
 ![photo_2023-10-18_08-01-33](https://github.com/P-div-2023-24-ODD/Repo-14/assets/146000297/f742f05a-5072-464e-8a64-0d8e20464c28)
 
 ### 2.6.2 Concept 2
-![photo_2023-10-18_08-01-39](https://github.com/P-div-2023-24-ODD/Repo-14/assets/146000297/036543fb-8f9a-48cd-851b-77710b631d22)
+![concept 2](https://github.com/P-div-2023-24-ODD/Repo-11/assets/146172121/8a00dfa6-6ada-4feb-a1d4-06950bc1ef22)
+
 
 ### 2.6.3 Concept 3
-![photo_2023-10-18_08-01-37](https://github.com/P-div-2023-24-ODD/Repo-14/assets/146000297/2d7ef005-f574-4869-85fe-0df3e3c3b7ed)
+![concept 3](https://github.com/P-div-2023-24-ODD/Repo-11/assets/146172121/b4b4cfde-2681-40cb-bcac-780c46bf0236)
+
 
 ### 2.6.4 Concept 4
 
@@ -77,4 +79,3 @@
 
 ### 2.6.5 Concept 5
 
-![photo_2023-10-18_08-01-35](https://github.com/P-div-2023-24-ODD/Repo-14/assets/146000297/2ef76d10-2e5f-4ca7-9d41-3a3462cace4c)
