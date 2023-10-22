@@ -1,4 +1,4 @@
-#  concept-1-guillotine paper cutting machine
+#  concept-1- paper cutting machine
 component's required: 
 *Mechanical components: nuts and bolts, blade, roller, chain, metal rods
 *Electrical components:  wires, DC motor, power adapter
