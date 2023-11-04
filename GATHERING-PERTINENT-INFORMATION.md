@@ -21,13 +21,14 @@ photo:
 ![image](https://github.com/P-div-2023-24-ODD/Repo-14/assets/146170123/5d5cc2bc-dcd8-4d60-99a9-b67c49d61fe5)
 
 
-## 2.4 concept-4-Digital Cutting Machine:
+## 2.4 concept-4-automated hand made paper cutting machine :
 component's required:  
 *Mechanical components: blade, roller, metal rods, wires, nuts and bolts, internal vacuum pump
 *Electrical components: DC motor, power adapter
-Link referred:https://youtu.be/tmXLU0WN0RM?si=GprNJnJO3lOdIfGz
+Link referred:https://youtube.com/shorts/l-0_6baozuQ?si=DiLH4kxVMYkcxT4w
 photo:
-![image](https://github.com/P-div-2023-24-ODD/Repo-14/assets/146170123/2b5c4f1d-c1b6-4409-a8f3-a4819d907ada)
+![WhatsApp Image 2023-11-04 at 18 23 25_049d544d](https://github.com/P-div-2023-24-ODD/Repo-11/assets/146172121/9604b42a-8ad8-4f67-a97d-38cfbc56ad7a)
+
 ## 2.5 concept-5-crank rod mechanism
 component's required:  
 *Mechanical components: blade, roller, metal rod, nuts and bolts, conveyor belt.
