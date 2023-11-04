@@ -22,7 +22,8 @@
                                                                 
 
 ## 2.2. Function tree
-![ft](https://github.com/P-div-2023-24-ODD/Repo-14/assets/146000297/06a1ab88-332f-4f96-abd6-2b6cfbf05fff)
+<img width="794" alt="image" src="https://github.com/P-div-2023-24-ODD/Repo-11/assets/146169795/090c374e-b983-4d02-ac1c-2bc72738ca1d">
+
 
 
 
