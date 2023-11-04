@@ -21,7 +21,7 @@ photo:
 ![image](https://github.com/P-div-2023-24-ODD/Repo-14/assets/146170123/5d5cc2bc-dcd8-4d60-99a9-b67c49d61fe5)
 
 
-## 2.4 concept-4-automated hand made paper cutting machine :
+## 2.4 concept-4- :rack and pinion mechanism based paper cutting machine
 component's required:  
 *Mechanical components: blade, roller, metal rods, wires, nuts and bolts, internal vacuum pump
 *Electrical components: DC motor, power adapter
