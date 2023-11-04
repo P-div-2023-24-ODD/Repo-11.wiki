@@ -75,7 +75,8 @@
 ### 2.6.3 Concept 3
 ![photo_2023-10-18_08-01-35](https://github.com/P-div-2023-24-ODD/Repo-14/assets/146000297/2ef76d10-2e5f-4ca7-9d41-3a3462cace4c)
 ### 2.6.4 Concept 4
-![photo_2023-10-18_08-01-39](https://github.com/P-div-2023-24-ODD/Repo-14/assets/146000297/036543fb-8f9a-48cd-851b-77710b631d22)
+![WhatsApp Image 2023-11-04 at 18 53 02_80912210](https://github.com/P-div-2023-24-ODD/Repo-11/assets/146172121/b4e4a665-6022-4952-9d33-c8a3c0c1ec10)
+
 
 
 ### 2.6.5 Concept 5
