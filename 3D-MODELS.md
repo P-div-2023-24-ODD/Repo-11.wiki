@@ -1,18 +1,12 @@
-#  mechanism "linear actuator "
-#  3d model of linear actuator
-![Screenshot (7)](https://github.com/P-div-2023-24-ODD/Repo-11/assets/146172121/50b1e4a8-6213-429c-93f5-0b02185d7560)
+#  3d models
 
-![linear actuator 2](https://github.com/P-div-2023-24-ODD/Repo-11/assets/146172121/7558a90f-c51b-4897-bebf-b6f6f6393329)
-
-![linear actustor 3](https://github.com/P-div-2023-24-ODD/Repo-11/assets/146172121/c8428156-b94a-4eb9-817c-2e3217b48859)
-
-#  project model
-
-![out 3](https://github.com/P-div-2023-24-ODD/Repo-11/assets/146172121/744b3f2c-3890-40ef-a0c5-76097ff9fc2b)
-
-![out1](https://github.com/P-div-2023-24-ODD/Repo-11/assets/146172121/c77d458d-d691-4a05-bb32-b227f5462912)
-
-![0ut last](https://github.com/P-div-2023-24-ODD/Repo-11/assets/146172121/745e232a-9155-4139-957b-e3f15b44a60a)
-
+![Screenshot (18)](https://github.com/P-div-2023-24-ODD/Repo-11/assets/146172121/3a5f3713-666c-47db-9852-3880d69ccd85)
+![Screenshot (17)](https://github.com/P-div-2023-24-ODD/Repo-11/assets/146172121/66739996-6514-4fc8-a91b-9851db4c191b)
+![Screenshot (19)](https://github.com/P-div-2023-24-ODD/Repo-11/assets/146172121/636befaa-68bd-468b-9100-b97b38256965)
+![Screenshot (20)](https://github.com/P-div-2023-24-ODD/Repo-11/assets/146172121/8bf111c7-5a1b-4860-87d3-ccefe87fdf11)
+![Screenshot (21)](https://github.com/P-div-2023-24-ODD/Repo-11/assets/146172121/30004629-9e8c-43a4-bb71-81ba8ab39ce5)
+![Screenshot (24)](https://github.com/P-div-2023-24-ODD/Repo-11/assets/146172121/748c3f4c-74a2-47dd-aeeb-ac48b518196a)
+![Screenshot (23)](https://github.com/P-div-2023-24-ODD/Repo-11/assets/146172121/88ce94b4-4eb6-4130-9879-0110f77304d5)
+![Screenshot (22)](https://github.com/P-div-2023-24-ODD/Repo-11/assets/146172121/82155840-cc6f-4b16-93f6-84b7426afb8f)
 
 
