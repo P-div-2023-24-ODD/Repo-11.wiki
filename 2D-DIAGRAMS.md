@@ -1,8 +1,6 @@
 
  ![WhatsApp Image 2023-11-20 at 08 25 47_e2fc78fe](https://github.com/P-div-2023-24-ODD/Repo-11/assets/146169795/0dedddd7-590d-4dc7-bff5-e210890c01b7)
 
-![WhatsApp Image 2023-11-20 at 08 25 48_72bf4286](https://github.com/P-div-2023-24-ODD/Repo-11/assets/146169795/490db383-3b87-487b-97d7-8ed401def281)
-
 ![WhatsApp Image 2023-11-20 at 08 25 48_fe1d8c73](https://github.com/P-div-2023-24-ODD/Repo-11/assets/146169795/f94a64ea-f96b-4e64-b2dc-8fc0565aad25)
 
 ![image](https://github.com/P-div-2023-24-ODD/Repo-11/assets/146172121/852e06cb-e275-469e-bf1b-29a4d9b7c39f)
