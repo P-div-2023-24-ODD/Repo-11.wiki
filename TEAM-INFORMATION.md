@@ -3,11 +3,11 @@
 
 NAME OF STUDENT | ROLL NO
 -- | --
-varsha | 1614
-balakrishna | 1667
-sagar | 1668
-madhu | 1658
-shifa | 1613
+Varsha | 1614
+Balakrishna | 1667
+Sagar | 1668
+Madhu | 1658
+Shifa | 1613
 
 <!--EndFragment-->
 </body>
