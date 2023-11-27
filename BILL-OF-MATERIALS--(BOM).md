@@ -7,7 +7,7 @@
 |4 | Foam sheet | Wood | 35cmx25cmx.02cm | 1 | Laser Cutting and Bending
 |5 | Holder | Acrylic sheet | 3cmx4cm | 1 | Laser Cutting and bending
 |6 | Rollers-Rubber material | Rubber sheet | 10x4x5 cm | 3 | bending
-|7 | 60 or 30 RPM DC Motor | Off the shelf(OTS) component | 12V 10RPM | 1 | -
+|7 | 60 or 30 RPM DC Motor | Off the shelf(OTS) component | 12V 10RPM | 2 | -
 |8| 2 channel relay | Off the shelf(OTS) component | 5V 10A | 1 | -
 |9 | Adapter 5V 2A | Off the shelf(OTS) component | 100-280V 50-60Hz | 1 | -
 |10| Breadboard 400 | Off the shelf(OTS) component | 830 Holes 16.5x5.5 | 1 | -
@@ -21,4 +21,4 @@
 |18 | Screw driver | Off the shelf(OTS) component | 2-18inches | 1 | -
 |19| DC power jack | Off the shelf(OTS) component | 1A 30V | 1 | -
 |20| Two way tape | Off the shelf(OTS) component | Thickness=0.080mm | 1 | -
-
+|
