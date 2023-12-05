@@ -20,5 +20,5 @@
 |17 | Screw driver | Off the shelf(OTS) component | 2-18inches | 1 | -
 |18| DC power jack | Off the shelf(OTS) component | 1A 30V | 1 | -
 |19| Two way tape | Off the shelf(OTS) component | Thickness=0.080mm | 3 | -
-|20|Nylon rod|20 cm|Axis of rotation|
+|20|Nylon rod|20 cm|-|Axis of rotation|
 |21|Fevigum|
