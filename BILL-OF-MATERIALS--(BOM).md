@@ -3,7 +3,7 @@
 SL NO | Part Name | Name of components | Specifications | Quantity
 -- | -- | -- | -- | --
 1 | BASE,SLIDER,TOP | FOAM SHEET | 10mm,1*1ft| -
-2 | BASE,SLIDER,TOP| FEVI BOND|- | -
+2 | BASE,SLIDER,TOP| FEVI BOND|- | 1
 3 | ARDUINO MEGA 2560 | OF THE SHELF | - | 1
 4 | BREAD BOARD | - | - | 1
 5 | BASE,SLIDER,TOP | ACRYLIC SHEET | 5mm,1*1ft | 1
