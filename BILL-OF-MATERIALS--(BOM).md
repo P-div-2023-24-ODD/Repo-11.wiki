@@ -4,8 +4,8 @@ SL NO | Part Name | Name of components | Specifications | Quantity
 -- | -- | -- | -- | --
 1 | BASE,SLIDER,TOP | FOAM SHEET | 10MM,1*1FT| -
 2 | BASE,SLIDER,TOP| FEVI BOND|- | 1
-3 | - | ARDUINO MEGA 2560  | - | 1
-4 | - | BREAD BOARD| - | 1
+3 | - | ARDUINO MEGA 2560  | OF THE SHELF COMPONENT | 1
+4 | - | BREAD BOARD| OF THE SHELF COMPONENT | 1
 5 | BASE,SLIDER,TOP | ACRYLIC SHEET | 5MM,1*1FT | 1
 6 | BASE | FOAM SHEET | 5MM,1*1ft | 1
 7 | AXIS OF ROTATION | NYLON ROD | 10MM,20CM | 1
