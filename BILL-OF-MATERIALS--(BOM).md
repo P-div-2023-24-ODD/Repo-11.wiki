@@ -1,5 +1,23 @@
 
-| SL.No | Part Name/drawing | Name of the consumable | Specifications | Quantity | 
-| ---- | ----------------- | ---------------------- | -------------- | -------- | ----------------------------- |
-| 1    | Arduino Mega 2560volts | Off the shelf(OTS) component | Operating Voltage-5V, Digital input pins=54, Analog pins=16, SRAM=8KB | 1 | -
-|2 |
+
+SL NO | Part Name | Name of components | Specifications | Quantity
+-- | -- | -- | -- | --
+1 | BASE | ACRYCLIC SHEET | 3*3FT | -
+2 | PADDLE | FOAM BOARD | 2*2FT | -
+3 | ARDUINO MEGA 2560 | OF THE SHELF | - | 1
+4 | BREAD BOARD | - | - | 1
+5 | WIRE STRIPPER | - | - | 1
+6 | SINGLE STD WIRE | - | 1MM | 1
+7 | INDICATION | LED BULB | - | 5
+8 | ROTATING WHEEL | FOAM BROAD | 70 X 40 mm | 1
+9 | STEPPER MOTOR | OF THE SHELF | 30 RPM | 1
+10 | EASY DRIVER | OF THE SHELF | - | 1
+11 | JUMPER WIRE | OF THE SHELF | - | 20
+12 | RESISTOR | OF THE SHELF | 1KOHM | 5
+13 | TWO WAY TAPE | OF THE SHELF | - | 1
+14 | SCREW DRIVER | OF THE SHELF | 3MM | 1
+15 | DC ADAPTOR | OF THE SHELF | 12V | 1
+16 | LOADER | FOAM BOARD | 50 X 35 mm | -
+17 | Target 2 | FOAM BOARD | 110 X 15 mm | -
+18 | SERVO MOTOR | OFF THE SHELF | 3000 RPM | 2
+
