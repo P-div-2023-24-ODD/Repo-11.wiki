@@ -64,20 +64,20 @@
 ![image](https://github.com/P-div-2023-24-ODD/Repo-14/assets/146170123/09a14fe8-d22d-429c-ac7c-c7411a53f2ac)
 ## 2.6 Concept generation
 ### 2.6.1 Concept 1
-![photo_2023-10-18_08-01-37](https://github.com/P-div-2023-24-ODD/Repo-14/assets/146000297/2d7ef005-f574-4869-85fe-0df3e3c3b7ed)
+![WhatsApp Image 2024-01-17 at 10 55 35_8b2edc32](https://github.com/P-div-2023-24-ODD/Repo-11/assets/146694349/a5c94f68-8d64-4de7-8f84-c0995736de7c)
+
 
 ### 2.6.2 Concept 2
-![photo_2023-10-18_08-01-22](https://github.com/P-div-2023-24-ODD/Repo-14/assets/146000297/48eb8aae-866d-4848-8b6e-2d41a1c7ca85)
 
+![WhatsApp Image 2024-01-17 at 10 55 36_1557e596](https://github.com/P-div-2023-24-ODD/Repo-11/assets/146694349/da3eacff-9083-4e20-afb0-2f79a81f7fc2)
 
 
 
 ### 2.6.3 Concept 3
-![photo_2023-10-18_08-01-35](https://github.com/P-div-2023-24-ODD/Repo-14/assets/146000297/2ef76d10-2e5f-4ca7-9d41-3a3462cace4c)
+![WhatsApp Image 2024-01-17 at 10 55 36_c7080250](https://github.com/P-div-2023-24-ODD/Repo-11/assets/146694349/c5628876-6568-42e2-a595-66063281365d)
+
 ### 2.6.4 Concept 4
 ![WhatsApp Image 2023-11-04 at 18 53 02_80912210](https://github.com/P-div-2023-24-ODD/Repo-11/assets/146172121/b4e4a665-6022-4952-9d33-c8a3c0c1ec10)
 
 
 
-### 2.6.5 Concept 5
-![photo_2023-10-18_08-01-33](https://github.com/P-div-2023-24-ODD/Repo-14/assets/146000297/f742f05a-5072-464e-8a64-0d8e20464c28)
