@@ -4,6 +4,6 @@
 |2.NAME|Bala krishna|Varsha|Sagar|Madhu|Shifa|
 |3.ADDRESS|KLE TECHNOLOGICAL UNIVERSITY|KLE TECHNOLOGICAL UNIVERSITY|KLE TECHNOLOGICAL UNIVERSITY|KLE TECHNOLOGICAL UNIVERSITY|KLE TECHNOLOGICAL UNIVERSITY|
 |4.EMAIL|01fe23bec250@kletech.ac.in|01fe23bcs047@kletech.ac.in|01fe23bec251@kletech.ac.in|o1fe23bee085@kletech.ac.in|01fe23bcs046@kletech.ac.in|
-|5.INTERESTS|GAMING|SPORTS|DRAWING,ANIME|CALLIGRAPHY|CODING|
+|5.INTERESTS|Videography|Watching movies|Anime,Gaming|Drawing|Coding|
 |6.SPECIAL SKILLS| - | - | - | - | - |
 |7.GITHUB|Balakrishna23062005|VarshaCA07|Sagar18092005|MadhuMManagooli|Shifaafnaan432004|
