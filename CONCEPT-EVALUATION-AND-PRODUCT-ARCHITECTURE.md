@@ -14,9 +14,9 @@
 |Portability          |5       |Datum    |(-)      |(--)      |(++)     |
 |Resources used|5     |Datum    |(++)     |(+)      |(-)      |
 |Cost                 |3       |Datum    |(-)      |(-)     |(+)      |
-|Score(+)             |        |0        |  1   |0       |6      |
-|Score(-)             |        |0        |  5     |8      |40       |
-|Total                |        |0        |12       |-27      |29       |
+|Score(+)             |        |0        |  1   |0       |10      |
+|Score(-)             |        |0        |  5     |8      |0       |
+|Total                |        |0        |6      |8     |  16    |
 
 ## 5.1 Justification For Score given
 |Design No. |Objective| Score allocated |Justification for the score|
