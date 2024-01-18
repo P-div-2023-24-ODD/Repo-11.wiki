@@ -1,24 +1,21 @@
 #2.1 Establishing Functions
 |sl.no | functions                          |
 |-----:|------------------------------------|
-|1     | Check the availability of the paper |
-|2     |Sense the paper                     |
-|3     |Hold the paper                     |
-|4     | Move the paper towards the blade   |
-|5     |stop the paper                      |
-|6     |Cut the paper                       |
-|7     |Release the trimmed paper           |
-|8     |Also cut papers in bulk             |
+|1     | Mainly cutting paper |
+|2     |  Programming                  |
+|3     |  Efficiently working                   |
+|4     |  Blade moves forward and backword  |
+
 ## functions from user and designers perspective.
 | sl.no  |Functions from User Perspective                         |Functions from Designer perspective                             |
 |-----:|----------------------------------------------------------|--------------------------------------------------------------- |                                       
 |     1|cuttting of papers| should cut papers in proper dimensions| should cut papers in proper dimensions                         |
-|     2|  size of the paper to be cut                             | should cut papers in sizes indicated by users                  |
+|     2|  size of the machine                         | 40 cm length and 16 cm width             |
 |     3|   papers must be cut precisely                           | papers must be cut precisely to avoid any wastage              |
-|    4 |   machine should be safe to use                          |machine should be installed with safety guards                  |
-|    5 | amount of papers to be cut                               |it should handle different sizes and thickness of papers        |
-|    6 |                                                          | detecting the presence of the paper                            |
-|    7 |                                                          | installing a mat to prevent damage to surface of machine       |
+|     4|Maintanance of the machine|                 Maintance free|
+|     5|Special features of the machine       |  Eco friendly and User friendly|
+       
+                                                
                                                                 
 
 ## 2.2. Function tree
@@ -37,28 +34,9 @@
 ## 2.4 identified subsystems 
 
 1. cutting the paper 
-2. notifiers
+2. programming
 3. power consumption 
-4. sensing the paper
-## 2.5 Interaction Details 
-### 2.5.1
-|subsystem 1 |subsystem 2 |subsystem 3 |subsystem 4|                           
-|------------|------------|------------|-----------|
-|spacial|no|yes|yes|
-|data|yes|no|yes|
-|material|yes|no|no|
-### 2.5.2
-|subsystem 2 |subsystem 3 |subsystem 4 |subsystem 1|                           
-|-----------:|------------|------------|-----------|
-|spacial     | yes        | no         | yes       |
-|data        |   yes      |yes         |  no       |
-|material    |no          |no          |yes        |
-### 2.5.3
-|subsystem 3 |subsystem 2 |subsystem 1 |subsystem 4|                           
-|-----------:|------------|------------|-----------|
-|spacial     | yes        | no         | yes       |
-|data        |   no       |yes         |  no       |
-|material    |no          |yes         |yes        |
+
 
 ## 2.6 Establishing means -Morphological chart
 ![image](https://github.com/P-div-2023-24-ODD/Repo-14/assets/146170123/09a14fe8-d22d-429c-ac7c-c7411a53f2ac)
