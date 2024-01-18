@@ -39,7 +39,8 @@
 
 
 ## 2.6 Establishing means -Morphological chart
-![image](https://github.com/P-div-2023-24-ODD/Repo-14/assets/146170123/09a14fe8-d22d-429c-ac7c-c7411a53f2ac)
+![image](https://github.com/P-div-2023-24-ODD/Repo-11/assets/146694349/de0b3660-d2d6-4fe2-96bb-9896391ae281)
+
 ## 2.6 Concept generation
 ### 2.6.1 Concept 1
 ![WhatsApp Image 2024-01-17 at 10 55 35_8b2edc32](https://github.com/P-div-2023-24-ODD/Repo-11/assets/146694349/a5c94f68-8d64-4de7-8f84-c0995736de7c)
