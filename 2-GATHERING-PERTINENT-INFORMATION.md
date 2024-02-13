@@ -12,10 +12,9 @@ https://youtu.be/Ap21rpDinU4
 
 ## 2.4 concept-4- :RACK AND PINION
 component's required:  
-*Mechanical components: blade, roller, metal rods, wires, nuts and bolts, internal vacuum pump
+*Mechanical components: blade, metal clmaps, wires, nuts and bolts,hinge
 *Electrical components: DC motor, power adapter
-Link referred:https://youtube.com/shorts/l-0_6baozuQ?si=DiLH4kxVMYkcxT4w
-photo:
+https://youtube.com/shorts/l-0_6baozuQ?si=DiLH4kxVMYkcxT4w
 ![WhatsApp Image 2023-11-04 at 18 23 25_049d544d](https://github.com/P-div-2023-24-ODD/Repo-11/assets/146172121/9604b42a-8ad8-4f67-a97d-38cfbc56ad7a)
 
 ## 2.5 concept-5-JWIE CARTON BOARD CUTTER
