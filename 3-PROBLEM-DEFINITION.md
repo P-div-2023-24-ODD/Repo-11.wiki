@@ -27,8 +27,7 @@ for a defined size,this can save time for many small scale industries
 |-----|------------------------|------------|
 |1.|WEIGHT OF THE MACHINE|IT SHOULD BE PORTABLE AND EASY TO CARRY|
 |2.|COST|LESSER THE BETTER|
-|3.|SAFETY|MACHINE SHOULD BE INSTALLED WITH PROTECTIVE GUARDS|
-|4.|PRECISION CUTTING|MACHINE SHOULD BE DESIGNED TO MAKE PRECISE AND ACCURATE CUTS|
+|3.|PRECISION CUTTING|MACHINE SHOULD BE DESIGNED TO MAKE PRECISE AND ACCURATE CUTS|
 
 ## 3.3 Identifying clients objectives
             Table 3: Objectives identified
