@@ -65,4 +65,11 @@ SL NO | Part Name | Name of components | Specifications | Quantity
 ![image](https://github.com/P-div-2023-24-ODD/Repo-11/assets/146694349/a106c128-b9ae-4221-a16a-65323df59bb8)
 
 
+# FLOW CHART
+
+
+![image](https://github.com/P-div-2023-24-ODD/Repo-11/assets/146694349/94096a56-93bc-4cdd-a2a9-2e301fb76f0d)
+
+
+
 
