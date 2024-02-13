@@ -14,9 +14,8 @@ https://youtu.be/Ap21rpDinU4
 Component's required:  
 *Mechanical components: blade, metal clmaps, wires, nuts and bolts,hinge
 *Electrical components: DC motor, power adapter
-https://youtube.com/shorts/l-0_6baozuQ?si=DiLH4kxVMYkcxT4w
 ![WhatsApp Image 2023-11-04 at 18 23 25_049d544d](https://github.com/P-div-2023-24-ODD/Repo-11/assets/146172121/9604b42a-8ad8-4f67-a97d-38cfbc56ad7a)
-
+https://youtube.com/shorts/l-0_6baozuQ?si=DiLH4kxVMYkcxT4w
 ## 2.5 Concept 5-JWIE CARTON BOARD CUTTER
 ![image](https://github.com/P-div-2023-24-ODD/Repo-11/assets/146169795/f1a8010f-5f54-4baf-955c-4bff998aa8d5)
 https://youtu.be/vSIIakHFr_g
